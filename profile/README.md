@@ -2,7 +2,9 @@ The KB is the National Library of the Netherlands. We bring research, reading, d
 
 You are currently at the Github page of the research department. Here you will find some code for our research projects.
 To get an idea what we do, here is a visual impression of our [work](https://kbnlresearch.github.io/),
-or visit the [lab](https://www.kb.nl/lab/) https://www.kb.nl/lab/
+or visit the [lab](https://www.kb.nl/lab/)
+
+https://www.kb.nl/lab/
 
 Share and enjoy.
 <!--
