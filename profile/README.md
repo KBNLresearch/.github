@@ -1,4 +1,4 @@
-We are moving away from Github.com to Codeberg.com, for latest research checkout:
+We are moving away from Github.com to Codeberg.org, for latest research checkout:
 
 https://codeberg.org/KBNLresearch
 
