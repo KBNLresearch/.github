@@ -2,7 +2,7 @@ The KB is the National Library of the Netherlands. We bring research, reading, d
 
 You are currently at the Github page of the research department. 
 
-The repo's found here are mainly for archival purpose since we've moved over to [codberg/KBNLresearch](https://codeberg.org/KBNLresearch)
+The repo's found here are mainly for archival purpose since we've moved over to [codberg.org/KBNLresearch](https://codeberg.org/KBNLresearch)
 
 To get an idea what we do, here is a visual impression of our [work](https://kbnlresearch.codeberg.page/),
 or visit the [lab](https://www.kb.nl/lab/)
